@@ -1,3 +1,8 @@
-Поставете тук Microsoft JDBC Driver for SQL Server (.jar), съвместим с вашия JDK.
-Например от пакета 12.6: mssql-jdbc-12.6.1.jre11.jar за JDK 11, 17 или 21.
-Използвайте само един подходящ JDBC JAR, не файловете -sources.jar или -javadoc.jar.
+Microsoft JDBC Driver 12.6.5 for SQL Server
+
+Необходими библиотеки:
+- mssql-jdbc-12.6.5.jre11.jar
+- mssql-jdbc_auth-12.6.5.x64.dll
+
+Проектът използва Java JDK 21 и Windows
+Authentication за връзка с SQL Server.
