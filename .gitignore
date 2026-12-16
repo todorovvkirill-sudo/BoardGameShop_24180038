@@ -1,5 +1,3 @@
 bin/
 out/
 *.class
-lib/*.jar
-lib/*.dll
