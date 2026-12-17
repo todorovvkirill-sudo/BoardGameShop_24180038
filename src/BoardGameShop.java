@@ -18,7 +18,7 @@ public class BoardGameShop extends JFrame {
     private final Properties config = new Properties();
 
     public BoardGameShop() {
-        super("BoardGame Shop - Магазин за настолни игри");
+        super("BoardGame Shop - Магазин за настолни игри | Кирил Цветомиров Тодоров | ФН: 24180038");
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setSize(950, 560);
         setMinimumSize(new Dimension(790, 420));
